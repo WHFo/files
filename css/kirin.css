@@ -261,7 +261,7 @@ html.theme-dark .app:before {
         background-color: rgba(255, 255, 255, 0.8);
     }
 }
-/* 修复主题10.1版本上侧栏hover闪烁问题(去掉了以下这段) */
+/* 修复主题10.1版本上侧栏hover透明度变化的问题(去掉了以下这段) */
 /*@media screen and (min-width: 992px) {*/
 /*    aside.col.w-md {*/
 /*        background-color: rgba(255, 255, 255, 0.9);*/
@@ -1221,5 +1221,8 @@ span.mr10 {
 .bg-light.lter {
     background-color: #f9f9f900 !important;
 }
-
+/*修复主题10.1版本上标签云文字被截断问题*/
+#tag_cloud-post a {
+    white-space: nowrap;
+}
 
